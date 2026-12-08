@@ -35,7 +35,7 @@
   },
   "Project2": {
     "Title": "Cone Drop Experiment",
-    "Desc": "Investigate the relationship between terminal velocity of falling paper cones and the number of cones dropped and evaluate whether the results were consistent with the quadratic drag model.<br><br>The experimental data was gathered as a group. The analysis of the data was done independently.",
+    "Desc": "Investigate the relationship between terminal velocity of falling paper cones and the number of cones dropped and evaluate whether the results were consistent with the quadratic drag model.<br><br>The experimental data was gathered as a group my role was dropping the cones. The analysis of the data was done independently using tracker software and excel to graph the final results and visualize our findings.",
     "GitHubRepo": "",
     "MainImage": "Picture6.png",
     "DetailImages": ["cone drop 1.png","cone drop 2.png"]
