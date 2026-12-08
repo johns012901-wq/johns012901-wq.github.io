@@ -22,8 +22,8 @@
   "Employment": "Special Medical Staffing",
   "Role": "Certified Pharmacy Technician",
   "EmploymentText": "My responsibilities include<br>-supporting the pharmacists<br>-managing patient information<br>-answering phones<br>-performing non-sterile compounding of oral medications.",
-  "Skills": ["SolidWorks(CSWA Certified", " MATLAB", " 3D printing, assembly & prototyping", " Materials testing & laboratory procedures"," Experimental data collection & analysis"],
-  "SkillsText": "My transferable strengths include: accuracy in high-volume work, safety and quality control, technical procedures, documentation, team collaboration, and attention to detail.",
+  "Skills": ["-SolidWorks(CSWA Certified)"<br>"-MATLAB"<br>"-3D printing<br>-assembly & prototyping"<br>"-Materials testing & laboratory procedures"<br>"-Experimental data collection & analysis"],
+  "SkillsText": "My transferable strengths include:<br>-accuracy in high-volume work<br>-safety and quality control<br>-technical procedures<br>-documentation<br>-team collaboration<br>-attention to detail.",
   "Resume": "Resume.pdf"  
 },
 "Project1": {
