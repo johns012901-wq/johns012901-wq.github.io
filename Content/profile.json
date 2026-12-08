@@ -27,14 +27,14 @@
   "Resume": "Resume Final.pdf"  
 },
 "Project1": {
-    "Title": "Sentry",
+    "Title": "Sentry<br>Senior Design Project",
     "Desc": "I am the lead Mechanical Eningeer on team Sentry. Sentry is a rover with hazardous chemcial sensing capabilities with the purpose of replacing people in testing hazardous areas, specifically in a industrial setting.<br><br>My primary responsibilities include but are not limited to:<br>-Designing and testing Sentries chassis<br>-Designing and testing Sentries drive train<br>-3D printing the gears for the drive train<br>-Ensuring all mechanical components mesh as intended",
     "GitHubRepo": "",
     "MainImage": "chill pill main.jpg",
     "DetailImages": ["chill pill 1.png","chill pill 2.png","chill pill 4.png","chill pill 5.png","Picture1.jpg","Picture2.jpg","Picture3.jpg"]
   },
   "Project2": {
-    "Title": "Chill Pill Dispenser",
+    "Title": "Chill Pill Dispenser<br>Junior Design Project",
     "Desc": "I worked on the Chill Pill Dispenser, an automated medication management system intended to help users follow routine medication schedules.<br><br>My primary responsibilities were designing 3 custom canisters from scratch in SolidWorks and prototyping those canisters using 3D printing and assembling hardware.",
     "GitHubRepo": "",
     "MainImage": "chill pill main.jpg",
