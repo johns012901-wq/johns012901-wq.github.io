@@ -34,11 +34,11 @@
     "DetailImages": ["chill pill 1.png","chill pill 2.png","chill pill 4.png","chill pill 5.png","Picture1.jpg","Picture2.jpg","Picture3.jpg"]
   },
   "Project2": {
-    "Title": "Cone Drop Experiment",
-    "Desc": "Investigate the relationship between terminal velocity of falling paper cones and the number of cones dropped and evaluate whether the results were consistent with the quadratic drag model.<br><br>The experimental data was gathered as a group my role was dropping the cones. The analysis of the data was done independently using tracker software and excel to graph the final results and visualize our findings.",
+    "Title": "Chill Pill Dispenser",
+    "Desc": "I worked on the Chill Pill Dispenser, an automated medication management system intended to help users follow routine medication schedules.<br><br>My primary responsibilities were designing 3 custom canisters from scratch in SolidWorks and prototyping those canisters using 3D printing and assembling hardware.",
     "GitHubRepo": "",
-    "MainImage": "Picture6.png",
-    "DetailImages": ["cone drop 1.png","cone drop 2.png"]
+    "MainImage": "chill pill main.jpg",
+    "DetailImages": ["chill pill 1.png","chill pill 2.png","chill pill 4.png","chill pill 5.png","Picture1.jpg","Picture2.jpg","Picture3.jpg"]
   },
   "Project3": {
     "Title": "Cone Drop Experiment",
