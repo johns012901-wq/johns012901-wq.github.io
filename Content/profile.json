@@ -48,10 +48,10 @@
     "DetailImages": ["hip 1.png","hip 2.png"]
   },
   "Project4": {
-    "Title": "",
-    "Desc": "",
+    "Title": "Research Proposal for Hip Replacement Devices",
+    "Desc": "Could graphene coatings on bearing surfaces reduce friction and wear enough to extend implant life?<br><br>I proposed a research topic to be done exploring whether coating both surfaces in a total hip joint replacement could extend the lifespan of the implant to about 40 years.",
     "GitHubRepo": "",
-    "MainImage": "",
-    "DetailImages": []
+    "MainImage": "Picture5.png",
+    "DetailImages": ["hip 1.png","hip 2.png"]
   }
 }
