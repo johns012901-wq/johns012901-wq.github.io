@@ -41,11 +41,11 @@
     "DetailImages": ["cone drop 1.png","cone drop 2.png"]
   },
   "Project3": {
-    "Title": "Research Proposal for Hip Replacement Devices",
-    "Desc": "Could graphene coatings on bearing surfaces reduce friction and wear enough to extend implant life?<br><br>I proposed a research topic to be done exploring whether coating both surfaces in a total hip joint replacement could extend the lifespan of the implant to about 40 years.",
+    "Title": "Cone Drop Experiment",
+    "Desc": "Investigate the relationship between terminal velocity of falling paper cones and the number of cones dropped and evaluate whether the results were consistent with the quadratic drag model.<br><br>The experimental data was gathered as a group my role was dropping the cones. The analysis of the data was done independently using tracker software and excel to graph the final results and visualize our findings.",
     "GitHubRepo": "",
-    "MainImage": "Picture5.png",
-    "DetailImages": ["hip 1.png","hip 2.png"]
+    "MainImage": "Picture6.png",
+    "DetailImages": ["cone drop 1.png","cone drop 2.png"]
   },
   "Project4": {
     "Title": "Research Proposal for Hip Replacement Devices",
