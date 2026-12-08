@@ -31,7 +31,7 @@
     "Desc": "I am the lead Mechanical Eningeer on team Sentry. Sentry is a rover with hazardous chemcial sensing capabilities with the purpose of replacing people in testing hazardous areas, specifically in a industrial setting.<br><br>My primary responsibilities include but are not limited to:<br>-Designing and testing Sentries chassis<br>-Designing and testing Sentries drive train<br>-3D printing the gears for the drive train<br>-Ensuring all mechanical components mesh as intended",
     "GitHubRepo": "",
     "MainImage": "Sentry main.png",
-    "DetailImages": ["Sentry 15 def.png","Sentry 15 stress.png","T 1.png","T 2.png","T 3.jpg"]
+    "DetailImages": ["Sentry 15 def.png","Sentry 15 stress.png","T 1.png","T 2.png","T 3.png"]
   },
   "Project2": {
     "Title": "Chill Pill Dispenser<br>Junior Design Project",
